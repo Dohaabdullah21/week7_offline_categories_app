@@ -1,0 +1,13 @@
+name: get_storage
+description: GetStorage 2.1.1 with fixes for awaited disk writes and file handle lifetimes.
+version: 2.1.1
+homepage: https://github.com/jonataslaw/get_storage
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: '>=4.0.0 <6.0.0'
+  path_provider: ^2.0.1
